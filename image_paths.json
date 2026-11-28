@@ -2944,7 +2944,7 @@
     "sheet": "simple"
   },
   "co2art-co2-drop-checker-solution-15ml": {
-    "path": "1/co2art-co2-drop-checker-solution-15ml.webp",
+    "path": "3/co2art-co2-drop-checker-solution-15ml.webp",
     "sheet": "simple"
   },
   "co2art-co2-hose-black-3m": {
@@ -10841,6 +10841,22 @@
   },
   "vre-ice-za-filter-materijal-500-ml": {
     "path": "3/vre-ice-za-filter-materijal-500-ml.webp",
+    "sheet": "variable"
+  },
+  "week-aqua-co2-nepovratni-difuzor-250-mm": {
+    "path": "1/week-aqua-co2-nepovratni-difuzor-250-mm.webp",
+    "sheet": "variable"
+  },
+  "week-aqua-co2-nepovratni-difuzor-300-mm": {
+    "path": "3/week-aqua-co2-nepovratni-difuzor-300-mm.webp",
+    "sheet": "variable"
+  },
+  "week-aqua-co2-nepovratni-difuzor-350-mm": {
+    "path": "3/week-aqua-co2-nepovratni-difuzor-350-mm.webp",
+    "sheet": "variable"
+  },
+  "week-aqua-co2-nepovratni-difuzor-400-mm": {
+    "path": "3/week-aqua-co2-nepovratni-difuzor-400-mm.webp",
     "sheet": "variable"
   },
   "week-aqua-co2-razdelnik": {
