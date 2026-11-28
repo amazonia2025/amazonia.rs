@@ -10843,6 +10843,10 @@
     "path": "3/vre-ice-za-filter-materijal-500-ml.webp",
     "sheet": "variable"
   },
+  "week-aqua-co2-razdelnik": {
+    "path": "3/week-aqua-co2-razdelnik.webp",
+    "sheet": "simple"
+  },
   "week-aqua-dupli-manometar-bo-ni-otvor": {
     "path": "3/week-aqua-dupli-manometar-bo-ni-otvor.webp",
     "sheet": "simple"
@@ -10857,6 +10861,26 @@
   },
   "week-aqua-dupli-manometar-gornji-otvor-solenoid": {
     "path": "3/week-aqua-dupli-manometar-gornji-otvor-solenoid.webp",
+    "sheet": "simple"
+  },
+  "week-aqua-gj-02": {
+    "path": "3/week-aqua-gj-02.webp",
+    "sheet": "simple"
+  },
+  "week-aqua-gj-03": {
+    "path": "3/week-aqua-gj-03.webp",
+    "sheet": "simple"
+  },
+  "week-aqua-gj-04": {
+    "path": "3/week-aqua-gj-04.webp",
+    "sheet": "simple"
+  },
+  "week-aqua-gj-05": {
+    "path": "3/week-aqua-gj-05.webp",
+    "sheet": "simple"
+  },
+  "week-aqua-gj-06": {
+    "path": "3/week-aqua-gj-06.webp",
     "sheet": "simple"
   },
   "week-aqua-l-serija-double-stand-app-l600pro-d2": {
@@ -10917,6 +10941,10 @@
   },
   "week-aqua-mag-pro": {
     "path": "3/week-aqua-mag-pro.webp",
+    "sheet": "simple"
+  },
+  "week-aqua-mini7pro-f": {
+    "path": "3/week-aqua-mini7pro-f.webp",
     "sheet": "simple"
   },
   "week-aqua-singl-manometar-bo-ni-otvor": {
