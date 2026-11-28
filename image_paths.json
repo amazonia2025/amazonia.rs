@@ -10843,6 +10843,22 @@
     "path": "3/vre-ice-za-filter-materijal-500-ml.webp",
     "sheet": "variable"
   },
+  "week-aqua-dupli-manometar-bo-ni-otvor": {
+    "path": "3/week-aqua-dupli-manometar-bo-ni-otvor.webp",
+    "sheet": "simple"
+  },
+  "week-aqua-dupli-manometar-bo-ni-otvor-solenoid": {
+    "path": "3/week-aqua-dupli-manometar-bo-ni-otvor-solenoid.webp",
+    "sheet": "simple"
+  },
+  "week-aqua-dupli-manometar-gornji-otvor": {
+    "path": "3/week-aqua-dupli-manometar-gornji-otvor.webp",
+    "sheet": "simple"
+  },
+  "week-aqua-dupli-manometar-gornji-otvor-solenoid": {
+    "path": "3/week-aqua-dupli-manometar-gornji-otvor-solenoid.webp",
+    "sheet": "simple"
+  },
   "week-aqua-l-serija-double-stand-app-l600pro-d2": {
     "path": "1/week-aqua-l-serija-double-stand-app-l600pro-d2.webp",
     "sheet": "variable"
@@ -10901,6 +10917,22 @@
   },
   "week-aqua-mag-pro": {
     "path": "3/week-aqua-mag-pro.webp",
+    "sheet": "simple"
+  },
+  "week-aqua-singl-manometar-bo-ni-otvor": {
+    "path": "3/week-aqua-singl-manometar-bo-ni-otvor.webp",
+    "sheet": "simple"
+  },
+  "week-aqua-singl-manometar-bo-ni-otvor-solenoid": {
+    "path": "3/week-aqua-singl-manometar-bo-ni-otvor-solenoid.webp",
+    "sheet": "simple"
+  },
+  "week-aqua-singl-manometar-gornji-otvor": {
+    "path": "3/week-aqua-singl-manometar-gornji-otvor.webp",
+    "sheet": "simple"
+  },
+  "week-aqua-singl-manometar-gornji-otvor-solenoid": {
+    "path": "3/week-aqua-singl-manometar-gornji-otvor-solenoid.webp",
     "sheet": "simple"
   },
   "week-aqua-v-serija-pedant-stil-v1200se-d2": {
